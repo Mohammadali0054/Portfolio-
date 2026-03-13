@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammadali Sarfaraz Makadi | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <!-- Animated Particle Background -->
+    <canvas id="particleCanvas" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -2; pointer-events: none;"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#" class="logo">Mohammadali<span>.Dev</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#co-curricular">Co-curricular</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <p class="subtitle">Hello, I'm</p>
+                <h1 class="title">Mohammadali <br><span class="gradient-text">Sarfaraz Makadi</span></h1>
+                <p class="description">Detail-oriented B.Tech Computer Science Engineering student with hands-on experience in Web Development and IoT embedded systems. Bridging technical problem-solving with leadership.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+            <div class="about-grid">
+                <div class="about-text glass-card">
+                    <h3>Professional Summary</h3>
+                    <p>I am a passionate software engineering student with a strong foundation in Web Technologies and Programming Languages. My experience extends from building responsive web pages to developing automated IoT embedded systems. As President of the Quickheal Cyberwarrior Club, I'm dedicated to driving cybersecurity awareness and demonstrating strong leadership.</p>
+                    <div class="skills">
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">HTML & CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">ASP.NET</span>
+                        <span class="skill-tag">Arduino (IoT)</span>
+                        <span class="skill-tag">Git / GitHub</span>
+                    </div>
+                </div>
+                <div class="about-stats glass-card">
+                    <div class="stat-item" style="text-align: left;">
+                        <h4 style="color: var(--accent); margin-bottom: 0.5rem; font-size: 1.5rem;">Education</h4>
+                        <p style="font-weight: 600;">D Y Patil Agriculture and Technical University</p>
+                        <p style="font-size: 0.9rem; opacity: 0.8; margin-bottom: 0.5rem;">B.Tech in Computer Science Engineering | Aug 2023 - Aug 2027</p>
+                        <p style="font-size: 0.9rem; color: var(--accent-dark);">CGPA: 6.91/10</p>
+                    </div>
+                    <div class="stat-item" style="text-align: left; margin-top: 1.5rem;">
+                        <h4 style="color: var(--accent); margin-bottom: 0.5rem; font-size: 1.5rem;">Certifications</h4>
+                        <p style="font-size: 0.9rem; margin-bottom: 0.3rem;"><i class="fas fa-check-circle" style="color: var(--accent); margin-right: 5px;"></i> IBM Python Certification</p>
+                        <p style="font-size: 0.9rem; margin-bottom: 0.3rem;"><i class="fas fa-check-circle" style="color: var(--accent); margin-right: 5px;"></i> Intro to Cybersecurity</p>
+                        <p style="font-size: 0.9rem;"><i class="fas fa-check-circle" style="color: var(--accent); margin-right: 5px;"></i> Ethical Hacking</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="projects">
+        <div class="container">
+            <h2 class="section-title">Work <span class="gradient-text">Experience</span></h2>
+            <div class="glass-card" style="margin-bottom: 2rem;">
+                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; margin-bottom: 1rem;">
+                    <h3>Assistant Web Developer</h3>
+                    <span style="color: var(--accent); font-weight: 600;">Sep 2022 - Sep 2023</span>
+                </div>
+                <p style="font-weight: 500; margin-bottom: 1rem; color: var(--accent-dark);">Scartech Ventures Private Limited | Ichalkaranji, Sangli, Maharashtra</p>
+                <ul style="list-style-type: none; padding-left: 0; opacity: 0.9;">
+                    <li style="margin-bottom: 0.8rem;"><i class="fas fa-angle-right" style="color: var(--accent); margin-right: 10px;"></i> Developed and maintained responsive web pages using HTML, CSS, and JavaScript to support company products.</li>
+                    <li style="margin-bottom: 0.8rem;"><i class="fas fa-angle-right" style="color: var(--accent); margin-right: 10px;"></i> Implemented user interface components based on design specifications, improving overall usability and consistency.</li>
+                    <li><i class="fas fa-angle-right" style="color: var(--accent); margin-right: 10px;"></i> Collaborated with senior developers to fix UI bugs and enhance cross-browser compatibility.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Co-Curricular & Awards Section (NEW) -->
+    <section id="co-curricular" class="about" style="padding-top: 0;">
+        <div class="container">
+            <h2 class="section-title">Co-Curriculars & <span class="gradient-text">Awards</span></h2>
+            
+            <div class="glass-card">
+                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; margin-bottom: 1rem;">
+                    <h3>President - Quickheal Cyberwarrior Club</h3>
+                    <span style="color: var(--accent); font-weight: 600;">2024 - 2025</span>
+                </div>
+                <p style="font-weight: 500; margin-bottom: 1rem; color: var(--accent-dark);">Leadership & Extracurriculars | Kolhapur, Maharashtra</p>
+                <ul style="list-style-type: none; padding-left: 0; opacity: 0.9;">
+                    <li style="margin-bottom: 0.8rem;"><i class="fas fa-angle-right" style="color: var(--accent); margin-right: 10px;"></i> Conducted numerous workshops focused on cybersecurity awareness and best practices.</li>
+                    <li style="margin-bottom: 0.8rem;"><i class="fas fa-angle-right" style="color: var(--accent); margin-right: 10px;"></i> Successfully spread cybersecurity awareness to over <strong>30,000+ students</strong> and <strong>10,000+ people</strong> through various events and initiatives.</li>
+                    <li style="margin-bottom: 0.8rem;"><i class="fas fa-angle-right" style="color: var(--accent); margin-right: 10px;"></i> Coordinated events and sessions in collaboration with peers and faculty to increase student participation in cyber safety initiatives.</li>
+                    <li style="margin-bottom: 0.8rem;"><i class="fas fa-trophy" style="color: #FFD700; margin-right: 10px;"></i> Won <strong>Best Cyber Club National Award</strong> (Quickheal Foundation, 2025)</li>
+                    <li><i class="fas fa-award" style="color: #FFD700; margin-right: 10px;"></i> Earned <strong>Best Anchor Award</strong> in University (Academic Year 2024-25)</li>
+                </ul>
+            </div>
+            
+            <!-- Additional Club Memberships -->
+            <div class="glass-card" style="margin-top: 2rem;">
+                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; margin-bottom: 1rem;">
+                    <h3>Core Member - University Technical Clubs</h3>
+                </div>
+                <p style="font-weight: 500; margin-bottom: 1rem; color: var(--accent-dark);">Active Participation & Organizing</p>
+                <ul style="list-style-type: none; padding-left: 0; opacity: 0.9;">
+                    <li style="margin-bottom: 0.8rem;"><i class="fas fa-users" style="color: var(--accent); margin-right: 10px;"></i> Actively participated as a core committee member in more than 3 major university technical clubs.</li>
+                    <li style="margin-bottom: 0.8rem;"><i class="fas fa-code" style="color: var(--accent); margin-right: 10px;"></i> <strong>Coding Club:</strong> Organized coding competitions, hackathons, and algorithm workshops for fellow students.</li>
+                    <li style="margin-bottom: 0.8rem;"><i class="fas fa-microphone" style="color: var(--accent); margin-right: 10px;"></i> <strong>Techspeak Hub:</strong> Facilitated technical discussions, debates, and presentations to improve communication skills among developers.</li>
+                    <li><i class="fas fa-shield-alt" style="color: var(--accent); margin-right: 10px;"></i> <strong>Cybersecurity Club:</strong> Assisted in coordinating ethical hacking and security vulnerability seminars.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="about">
+        <div class="container">
+            <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+            <div class="project-grid">
+                
+                <!-- Project 1 -->
+                <div class="project-card glass-card">
+                    <div class="project-img-wrapper">
+                        <div class="project-img placeholder-img" id="proj-img-1"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Automated Billing Trolley (IoT)</h3>
+                        <p>Designed an IoT-based smart shopping trolley using Arduino and embedded systems to automate billing inside retail stores. Implemented automatic product detection and real-time cart item listing, generating the bill as items are added or removed, significantly reducing manual checkout time.</p>
+                        <div class="project-tech">
+                            <span>Arduino</span>
+                            <span>C (Embedded)</span>
+                            <span>Sensors</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 (Filler for symmetry since only 1 project in resume) -->
+                <div class="project-card glass-card">
+                    <div class="project-img-wrapper">
+                        <div class="project-img placeholder-img" id="proj-img-2"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Web Development Portfolio</h3>
+                        <p>A personal portfolio website built with semantic HTML, modern styling using CSS3 variables and Flexbox/Grid, and JavaScript for scroll animations and dynamic interactions. Focuses on performance and premium aesthetics.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>Vanilla JS</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+            <div class="contact-wrapper glass-card">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm currently seeking entry-level software or web development roles and eager to contribute my technical and problem-solving skills to a dynamic team. If you have an opportunity or just want to say hi, I'd love to hear from you!</p>
+                    <ul class="contact-details">
+                        <li><i class="fas fa-phone"></i> +91 97665 88232</li>
+                        <li><i class="fas fa-envelope"></i> mohammadalisarfarazmakadi@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Sangli, Maharashtra, India</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/mohammadali-makadi" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <!-- Add other links if available -->
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary submit-btn">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Mohammadali Sarfaraz Makadi. Crafted with <i class="fas fa-heart" style="color: var(--accent);"></i> passing.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
